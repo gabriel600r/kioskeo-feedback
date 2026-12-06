@@ -1,6 +1,6 @@
 # Privacy Policy — Kioskeo
 
-**Last updated:** September 23, 2026
+**Last updated:** December 6, 2026
 
 ## Introduction
 
@@ -18,6 +18,18 @@ The App stores the following data **locally on your device only**:
 - **Preferences:** App settings like theme and business name (stored in SharedPreferences)
 
 This data never leaves your device unless you export or share it yourself, and it is deleted when you uninstall the App.
+
+## Ideas and Problems You Send Me
+
+If you use More › “Send an idea or a problem” (also in Settings › “Report issue or suggestion”), or the “What is Kioskeo missing?” card, the app sends to a server of mine at egeainc.com, over the internet and encrypted (HTTPS):
+- what you write in the message;
+- your WhatsApp or email, only if you add it (it is optional), so I can reply;
+- the app, the version, the language, whether you are PRO and whether it is an idea or a problem;
+- a random number the app creates the first time you send something, to count how many messages each phone sends and stop abuse. It is not your phone's identifier or your advertising ID.
+
+Nothing from your shop is sent: no products, sales or clients. The server does not keep your IP address. It reaches me as a Telegram notification on my phone. The server deletes it after 30 days; a copy stays in my system while it helps me improve the app. I do not sell it or share it with anyone. If you want me to delete it, ask me the same way or in an issue.
+
+If you choose to post it on GitHub, you post it on GitHub yourself: anyone can see it there and GitHub's rules apply.
 
 ## Advertising
 
@@ -49,12 +61,13 @@ The App connects to the internet for:
 
 1. **In-app purchases:** Processed entirely through Google Play Billing. We do not have access to your payment information. Google's privacy policy applies to these transactions.
 2. **Ads (free version only):** Loading ads from Google AdMob, as described above.
+3. **Ideas and problems:** Sending me what you write from “Send an idea or a problem”, as described above.
 
 ## Permissions
 
 The App requests the following Android permissions:
 - **Camera:** Used for scanning product barcodes. Images are processed on-device only and are never recorded or transmitted.
-- **Internet:** Required for in-app purchases through Google Play and for loading ads in the free version.
+- **Internet:** For in-app purchases through Google Play, to send me ideas or problems and, in the free version, for loading ads.
 - **Advertising ID:** Used by Google AdMob to show ads in the free version.
 - **Storage:** Used for importing product lists (PDF/Excel/CSV) and exporting/importing database backups. Files are processed locally only.
 
@@ -72,7 +85,7 @@ We may update this Privacy Policy from time to time. Changes will be posted on t
 
 ## Contact
 
-If you have questions about this Privacy Policy, please open an issue at:
+If you have questions about this Privacy Policy, write to me from More › “Send an idea or a problem” or open an issue at:
 https://github.com/gabriel600r/kioskeo-feedback/issues
 
 ---
