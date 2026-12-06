@@ -21,8 +21,11 @@ Punto de venta (POS) para kioscos, almacenes y comercios chicos, solo con el cel
 
 ---
 
-## 🔥 NUEVO EN ESTA VERSIÓN (v1.15.2)
+## 🔥 NUEVO EN ESTA VERSIÓN (v1.16.0)
 
+- **Mandame tus ideas:** en Más, «Enviar una idea o un problema»: contame qué te falta o qué no anda y me llega directo, sin registrarte.
+
+### En la v1.15.2: comprar PRO sin trabas
 - **Comprar PRO sin trabas:** si Google Play se actualiza con Kioskeo abierto, comprar o restaurar PRO ya no se queda colgado: Kioskeo se vuelve a conectar solo.
 
 ### En la v1.15.1: el portal sigue prendido

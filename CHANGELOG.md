@@ -4,6 +4,10 @@ Los cambios de cada versión de Kioskeo, tal como aparecen en "Novedades" dentro
 
 ---
 
+## [1.16.0] - 2026-12-06
+
+- **Mandame tus ideas:** En Más, «Enviar una idea o un problema»: contame qué te falta o qué no anda y me llega directo, sin registrarte.
+
 ## [1.15.2] - 2026-11-10
 
 - **Comprar PRO sin trabas:** Si Google Play se actualiza con Kioskeo abierto, comprar o restaurar PRO ya no se queda colgado: Kioskeo se vuelve a conectar solo.

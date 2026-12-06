@@ -21,8 +21,11 @@ A point of sale (POS) for convenience stores, corner shops and small businesses,
 
 ---
 
-## 🔥 NEW IN THIS VERSION (v1.15.2)
+## 🔥 NEW IN THIS VERSION (v1.16.0)
 
+- **Send me your ideas:** in More, “Send an idea or a problem”: tell me what's missing or what isn't working and it reaches me directly, no sign-up.
+
+### In v1.15.2: buying PRO without hiccups
 - **Buying PRO without hiccups:** if Google Play updates while Kioskeo is open, buying or restoring PRO no longer hangs: Kioskeo reconnects by itself.
 
 ### In v1.15.1: the portal stays on

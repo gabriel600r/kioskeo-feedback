@@ -21,8 +21,11 @@ Ponto de venda (PDV) para mercadinhos, lojas e pequenos comércios, só com o ce
 
 ---
 
-## 🔥 NOVO NESTA VERSÃO (v1.15.2)
+## 🔥 NOVO NESTA VERSÃO (v1.16.0)
 
+- **Me mande suas ideias:** em Mais, «Enviar uma ideia ou um problema»: me conta o que falta ou o que não funciona e chega direto para mim, sem cadastro.
+
+### Na v1.15.2: comprar o PRO sem travar
 - **Comprar o PRO sem travar:** se o Google Play se atualizar com o Kioskeo aberto, comprar ou restaurar o PRO não fica mais travado: o Kioskeo se reconecta sozinho.
 
 ### Na v1.15.1: o portal continua ligado
