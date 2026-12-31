@@ -21,8 +21,17 @@ Ponto de venda (PDV) para mercadinhos, lojas e pequenos comércios, só com o ce
 
 ---
 
-## 🔥 NOVO NESTA VERSÃO (v1.16.0)
+## 🔥 NOVO NESTA VERSÃO (v1.17.0)
 
+- **Venda mais rápido:** Seus produtos na tela, os mais vendidos primeiro. Toque neles e a venda se monta sozinha, com o total sempre à vista.
+- **Cobre com um toque:** Exato ou com a nota que te dão, e o troco em destaque. Também com cartão e com desconto. Errou? Anule a venda e tudo volta ao lugar.
+- **O fiado em dia:** Quem te deve, desde quando e quanto pagou da última vez. E uma mensagem de WhatsApp pronta para avisar.
+- **Cadastre sua loja em minutos:** Traga a lista do seu fornecedor em Excel ou PDF: você vê o que muda antes de salvar, e pode desfazer.
+- **Saiba o que repor:** Escolha quando avisar, quando restarem 5 ou quantos quiser, e envie a lista ao fornecedor pelo Resumo.
+- **A loja inteira no computador:** Vender, vendas, produtos, preços, clientes, caixa e resumo, com a mesma cara do celular. Ver é grátis, e vender por lá você testa grátis: 30 vendas ou 30 dias.
+- **Novo no PRO:** Sua cópia é salva sozinha toda noite no seu Google Drive, você imprime etiquetas de preço e manda o mês para o contador em uma planilha. Dá para testar tudo isso grátis.
+
+### Na v1.16.0: suas ideias, direto para mim
 - **Me mande suas ideias:** em Mais, «Enviar uma ideia ou um problema»: me conta o que falta ou o que não funciona e chega direto para mim, sem cadastro.
 
 ### Na v1.15.2: comprar o PRO sem travar
@@ -47,82 +56,92 @@ Ponto de venda (PDV) para mercadinhos, lojas e pequenos comércios, só com o ce
 ## 📸 CAPTURAS DE TELA
 
 <div align="center">
-  <img src="./assets/ficha/1.png" width="23%" alt="Início"/>
-  <img src="./assets/ficha/2.png" width="23%" alt="Escaneie e venda"/>
-  <img src="./assets/ficha/3.png" width="23%" alt="Tela de vendas"/>
-  <img src="./assets/ficha/4.png" width="23%" alt="Ajustes"/>
+  <img src="./assets/ficha/pt/1.png" width="23%" alt="Vender"/>
+  <img src="./assets/ficha/pt/2.png" width="23%" alt="Cobrar"/>
+  <img src="./assets/ficha/pt/3.png" width="23%" alt="Clientes"/>
+  <img src="./assets/ficha/pt/4.png" width="23%" alt="Ler códigos"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/5.png" width="23%" alt="Resumo"/>
-  <img src="./assets/ficha/6.png" width="23%" alt="Relatórios"/>
-  <img src="./assets/ficha/7.png" width="23%" alt="Catálogo de produtos"/>
-  <img src="./assets/ficha/8.png" width="23%" alt="Entrada com PIN"/>
+  <img src="./assets/ficha/pt/5.png" width="23%" alt="No computador"/>
+  <img src="./assets/ficha/pt/6.png" width="23%" alt="Resumo"/>
+  <img src="./assets/ficha/pt/7.png" width="23%" alt="Trazer a lista"/>
+  <img src="./assets/ficha/pt/8.png" width="23%" alt="Fechar o caixa"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/compu-1.png" width="48%" alt="No computador: vender"/>
-  <img src="./assets/ficha/compu-2.png" width="48%" alt="No computador: relatórios"/>
+  <img src="./assets/ficha/pt/compu-1.png" width="48%" alt="No computador: vender"/>
+  <img src="./assets/ficha/pt/compu-2.png" width="48%" alt="No computador: produtos"/>
 </div>
-
-<sub>Capturas da versão em espanhol.</sub>
 
 ---
 
 ## 🛠️ FUNÇÕES
 
 ### ⚡ Venda rápida
-- Toca o produto, cobra e pronto. Ou escaneie o código de barras com a câmera.
-- Favoritos para os produtos que mais vendem e bipe ao escanear, como no caixa do supermercado.
-- Dinheiro, transferência, cartão ou fiado, com calculadora de troco.
-- Descontos com motivo e confirmação dupla acima de um limite.
+- Seus produtos na tela, os mais vendidos primeiro: toque e cobre.
+- Leia com a câmera do celular, um produto atrás do outro, com bipe.
+- 💵 Toque na nota que te deram e o troco sai sozinho.
+- 💳 Dinheiro, PIX, cartão ou fiado.
+- 🏷️ Descontos em % ou em valor, com limite para os funcionários.
+- ↩️ Errou? Anule a venda e o estoque e o caixa voltam ao lugar.
+- 🧾 Envie o comprovante pelo WhatsApp.
 
 ### 💻 No computador
 - Abra o Kioskeo no navegador de um computador do seu Wi-Fi, sem instalar nada.
 - O celular lê os códigos e cada produto aparece no computador na hora.
-- Carrinho, produtos, caixa e relatórios na tela grande.
-- Com PRO, venda, cobre e edite pelo computador, também com leitor USB.
+- Vendas, produtos, clientes, caixa e resumo na tela grande.
+- Venda, cobre e edite por lá, também com leitor USB: grátis por 30 vendas ou 30 dias.
 
 ### 📦 Produtos
-- Comece com 716 produtos típicos de mercadinho, com código de barras e preços de referência.
-- Cadastre à mão, escaneando, via CSV/Excel ou lendo o PDF do seu fornecedor, com prévia.
-- Fotos, estoque mínimo, custo e preço de venda; categorias com cor e ícone.
-- Ajuste de preços em massa (% ou valor fixo, por categoria ou todos).
+- Cadastre à mão, escaneando ou com o Excel, CSV ou PDF do seu fornecedor: veja o que muda antes de salvar.
+- Ainda não quer cadastrar? Conheça o app com produtos de exemplo.
+- Fotos, estoque mínimo, custo e preço de venda.
+- 🔍 Busca instantânea por nome ou código.
+- 📈 Mude muitos preços de uma vez (% ou valor fixo). Se errou, desfaça.
+- 🚚 Chegou mercadoria: informe quantos e veja o preço para ganhar o mesmo.
 
 ### 🗃️ Caixa
-- Abertura com valor inicial e fechamento comparando o esperado com o contado.
-- Despesas do dia e histórico com o detalhe por método de pagamento.
-- Fechamentos em PDF para compartilhar.
+- Abra com o que há na gaveta e feche contando o dinheiro: veja se confere.
+- Registre as despesas do dia (mercadoria, serviços, aluguel, salários).
+- Todos os fechamentos guardados, para ver ou enviar pelo WhatsApp.
 
 ### 👥 Clientes e fiado
-- Clientes com saldo, vendas fiadas e pagamentos parciais ou totais.
-- Histórico de movimentações por cliente.
+- Quem te deve, quanto e desde quando.
+- Pagamentos parciais ou totais, com as movimentações de cada cliente.
+- 💬 Avise pelo WhatsApp com a mensagem já escrita.
 
-### 📊 Resumo e relatórios
-- Faturamento, lucro e produtos mais vendidos em tempo real.
-- Relatórios por dia, semana e mês, com gráficos.
+### 📊 Resumo
+- O que vendeu e o que ganhou: hoje, na semana, no mês ou nos dias que escolher.
+- O que falta repor, numa lista para enviar ao fornecedor.
+- Os mais vendidos e como te pagaram.
 
-### 🔒 Segurança e funcionários
-- PIN do dono e digital; bloqueio automático por inatividade.
-- Funcionários com PIN e permissões personalizadas: cada venda fica assinada.
-- Registro de cancelamentos, descontos e alterações de estoque.
+### 🔒 Segurança
+- PIN do dono + desbloqueio por digital.
+- Bloqueio automático, no tempo que você escolher.
+- Registro de anulações, descontos e mudanças de preço e de estoque.
+
+### 👔 Funcionários
+- Cada um com seu PIN e suas permissões.
+- Cada venda fica assinada: saiba quem fez o quê.
+- Troca rápida de usuário sem fechar o app.
 
 ### ☁️ Backups
-- Backup automático a cada 24 horas; os últimos 10 ficam guardados.
-- Exporte via WhatsApp, Drive ou Gmail.
+- Feitos automaticamente, com os últimos 10 guardados.
+- Envie uma cópia para você mesmo pelo WhatsApp, Drive ou Gmail.
 
 ### 🎨 Do seu jeito
 - Tema claro, escuro ou automático.
 - Português (Brasil), espanhol e inglês.
-- Escolha sua moeda: BRL, USD, EUR, ARS e mais.
+- Mais de 150 moedas: BRL, USD, EUR, ARS e mais.
 
 ---
 
 ## 💎 GRÁTIS, E PRO SEM ANÚNCIOS
 
-Todas as funções do celular são grátis e sem limites. A versão grátis mostra um anúncio pequeno, nunca enquanto você cobra.
+Todas as funções do celular são grátis e sem limites. A versão grátis tem publicidade, nunca enquanto você cobra.
 
-Se preferir não ver anúncios, o **Kioskeo PRO** tira a publicidade de todo o app e inclui: vender, cobrar e editar pelo computador; imprimir pelo computador cupons, fechamentos e relatórios; o nome do seu negócio no topo; e suporte prioritário. Plano mensal, anual ou pagamento único, com 7 dias grátis.
+Se preferir não ver anúncios, o **Kioskeo PRO** tira a publicidade de todo o app e inclui: vender e cobrar pelo computador, sem limite; etiquetas de preço para imprimir; sua cópia, sozinha, toda noite no seu Google Drive; a planilha do mês para o seu contador; seu logo e seu nome no comprovante; e suporte prioritário. Plano mensal, anual ou pagamento único, com 7 dias grátis.
 
 ---
 

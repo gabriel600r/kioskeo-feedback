@@ -4,6 +4,16 @@ Los cambios de cada versión de Kioskeo, tal como aparecen en "Novedades" dentro
 
 ---
 
+## [1.17.0] - 2026-12-30
+
+- **Vendé más rápido:** Tus productos en pantalla, los más vendidos primero. Tocalos y la venta se arma sola, con el total siempre a la vista.
+- **Cobrá de un toque:** Justo o con el billete que te dan, y el vuelto en grande. También con tarjeta y con descuento. ¿Te equivocaste? Anulás la venta y todo vuelve a su lugar.
+- **El fiado, al día:** Quién te debe, desde cuándo y cuánto pagó la última vez. Y un mensaje de WhatsApp ya escrito para avisarle.
+- **Cargá tu kiosco en minutos:** Traé la lista de tu proveedor en Excel o PDF: ves qué cambia antes de guardar, y si no era, la deshacés.
+- **Sabés qué reponer:** Elegí cuándo te avisa, cuando queden 5 o los que quieras, y mandale la lista a tu proveedor desde el Resumen.
+- **La compu, completa:** Vender, ventas, productos, precios, clientes, caja y resumen, con la misma cara que en el celu. Mirar es gratis, y vender desde ahí lo probás gratis: 30 ventas o 30 días.
+- **Nuevo con PRO:** Tu copia se guarda sola cada noche en tu Google Drive, imprimís los carteles de precios y le mandás el mes a tu contador en una planilla. Todo eso lo podés probar gratis.
+
 ## [1.16.0] - 2026-12-06
 
 - **Mandame tus ideas:** En Más, «Enviar una idea o un problema»: contame qué te falta o qué no anda y me llega directo, sin registrarte.

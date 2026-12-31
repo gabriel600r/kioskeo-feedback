@@ -21,8 +21,17 @@ A point of sale (POS) for convenience stores, corner shops and small businesses,
 
 ---
 
-## 🔥 NEW IN THIS VERSION (v1.16.0)
+## 🔥 NEW IN THIS VERSION (v1.17.0)
 
+- **Sell faster:** Your products on screen, best sellers first. Tap them and the sale adds up by itself, with the total always in sight.
+- **Charge in one tap:** Exact, or the bill you are handed, with the change in big numbers. Cards and discounts too. Made a mistake? Void the sale and everything goes back.
+- **Tabs up to date:** Who owes you, since when, and what they last paid. And a WhatsApp message already written to remind them.
+- **Set up your shop in minutes:** Bring your supplier's list in Excel or PDF: you see what changes before saving, and you can undo it.
+- **Know what to restock:** Choose when it warns you, at 5 left or whatever you like, and send the list to your supplier from the Summary.
+- **The whole shop on your computer:** Selling, sales, products, prices, customers, register and summary, just as on your phone. Viewing is free, and you can try selling from there for free: 30 sales or 30 days.
+- **New with PRO:** Your copy saves itself every night in your Google Drive, you print price tags, and you send your accountant the month in a spreadsheet. You can try all of it for free.
+
+### In v1.16.0: your ideas, straight to me
 - **Send me your ideas:** in More, “Send an idea or a problem”: tell me what's missing or what isn't working and it reaches me directly, no sign-up.
 
 ### In v1.15.2: buying PRO without hiccups
@@ -47,82 +56,92 @@ A point of sale (POS) for convenience stores, corner shops and small businesses,
 ## 📸 SCREENSHOTS
 
 <div align="center">
-  <img src="./assets/ficha/1.png" width="23%" alt="Start"/>
-  <img src="./assets/ficha/2.png" width="23%" alt="Scan and sell"/>
-  <img src="./assets/ficha/3.png" width="23%" alt="Sales screen"/>
-  <img src="./assets/ficha/4.png" width="23%" alt="Settings"/>
+  <img src="./assets/ficha/en/1.png" width="23%" alt="Selling"/>
+  <img src="./assets/ficha/en/2.png" width="23%" alt="Charging"/>
+  <img src="./assets/ficha/en/3.png" width="23%" alt="Customers"/>
+  <img src="./assets/ficha/en/4.png" width="23%" alt="Scanning"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/5.png" width="23%" alt="Summary"/>
-  <img src="./assets/ficha/6.png" width="23%" alt="Reports"/>
-  <img src="./assets/ficha/7.png" width="23%" alt="Product catalog"/>
-  <img src="./assets/ficha/8.png" width="23%" alt="PIN login"/>
+  <img src="./assets/ficha/en/5.png" width="23%" alt="On the computer"/>
+  <img src="./assets/ficha/en/6.png" width="23%" alt="Summary"/>
+  <img src="./assets/ficha/en/7.png" width="23%" alt="Bringing in a list"/>
+  <img src="./assets/ficha/en/8.png" width="23%" alt="Closing the register"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/compu-1.png" width="48%" alt="On the computer: selling"/>
-  <img src="./assets/ficha/compu-2.png" width="48%" alt="On the computer: reports"/>
+  <img src="./assets/ficha/en/compu-1.png" width="48%" alt="On the computer: selling"/>
+  <img src="./assets/ficha/en/compu-2.png" width="48%" alt="On the computer: products"/>
 </div>
-
-<sub>Screenshots of the Spanish version.</sub>
 
 ---
 
 ## 🛠️ FEATURES
 
 ### ⚡ Fast checkout
-- Tap the product, charge and done. Or scan the barcode with the camera.
-- Favorites for your best sellers, and a beep on scan like a supermarket register.
-- Cash, bank transfer, card or store credit, with a change calculator.
-- Discounts with a reason, and double confirmation above a threshold.
+- Your products on screen, best sellers first: tap and charge.
+- Scan with your phone camera, one product after another, with a beep.
+- 💵 Tap the bill you're given and the change is worked out.
+- 💳 Cash, bank transfer, card or on credit.
+- 🏷️ Discounts by % or amount, with a cap for your employees.
+- ↩️ Made a mistake? Void the sale: stock and cash go back as they were.
+- 🧾 Send the receipt on WhatsApp.
 
 ### 💻 On the computer
 - Open Kioskeo in the browser of a computer on your Wi-Fi, nothing to install.
 - Your phone scans the barcodes and each product shows up on the computer instantly.
-- Cart, products, register and reports on a big screen.
-- With PRO, sell, charge and edit from the computer, USB scanner included.
+- Sales, products, customers, register and summary on a big screen.
+- Sell, charge and edit from there, USB scanner included: free for 30 sales or 30 days.
 
 ### 📦 Products
-- Start with 716 typical convenience store products, with barcodes and reference prices.
-- Add them by hand, by scanning, from CSV/Excel or by reading your supplier's PDF, with a preview.
-- Photos, minimum stock, cost and selling price; categories with color and icon.
-- Bulk price updates (% or fixed amount, by category or all).
+- Add products by hand, by scanning, or from your supplier's Excel, CSV or PDF list: see what changes before saving.
+- Not ready yet? Look around first with sample products.
+- Photos, minimum stock, cost and selling price.
+- 🔍 Instant search by name or barcode.
+- 📈 Change many prices at once (% or fixed amount), and undo it if it was wrong.
+- 🚚 Stock came in: enter how many, and get the price that keeps your margin.
 
 ### 🗃️ Cash drawer
-- Open with starting cash and close comparing expected vs counted.
-- Daily expenses and history broken down by payment method.
-- Closings as PDF to share.
+- Open with what's in the drawer and close by counting it: see if it matches.
+- Log daily expenses (stock, services, rent, wages).
+- Every closing is kept, to look at or send on WhatsApp.
 
-### 👥 Customers and store credit
-- Customers with a balance, credit sales and partial or full payments.
-- Transaction history per customer.
+### 👥 Customers and tabs
+- Who owes you, how much, and since when.
+- Partial or full payments, with every movement of each customer.
+- 💬 Remind them on WhatsApp with the message already written.
 
-### 📊 Summary and reports
-- Revenue, profit and top products in real time.
-- Daily, weekly and monthly reports, with charts.
+### 📊 Summary
+- What you sold and what you earned: today, this week, this month or the days you pick.
+- What to restock, as a list to send to your supplier.
+- Best sellers and how you were paid.
 
-### 🔒 Security and employees
-- Owner PIN and fingerprint; auto-lock after inactivity.
-- Employees with PIN and custom permissions: every sale is signed.
-- Log of voids, discounts and stock changes.
+### 🔒 Security
+- Owner PIN + fingerprint unlock.
+- Auto-lock after the time you choose.
+- A log of voids, discounts, and price and stock changes.
+
+### 👔 Employees
+- Each with their own PIN and permissions.
+- Every sale is signed: know who did what.
+- Quick user switch without closing the app.
 
 ### ☁️ Backups
-- Automatic backup every 24 hours; the last 10 are kept.
-- Export via WhatsApp, Drive or Gmail.
+- Made automatically, and the last 10 are kept.
+- Send yourself a copy by WhatsApp, Drive or Gmail.
 
 ### 🎨 Your way
 - Light, dark or automatic theme.
 - English, Spanish and Portuguese.
-- Choose your currency: USD, EUR, ARS, BRL, MXN, CLP, UYU and more.
+- Over 150 currencies: USD, EUR, ARS, BRL, MXN, CLP, UYU and more.
 
 ---
 
 ## 💎 FREE, AND PRO WITHOUT ADS
 
-Every phone feature is free, with no limits. The free version shows a small ad, never while you charge.
+Every phone feature is free, with no limits. The free version has ads, never while you charge.
 
-If you'd rather not see ads, **Kioskeo PRO** removes them from the whole app and adds: selling, charging and editing from the computer; printing receipts, closings and reports from the computer; your kiosk's name up top; and priority support. Monthly, annual or one-time plan, with a 7-day free trial.
+If you'd rather not see ads, **Kioskeo PRO** removes them from the whole app and adds: selling and charging from the computer, with no limit; price tags to print; a copy that saves itself every night in your Google Drive; the month's spreadsheet for your accountant; your logo and name on the receipt; and priority support. Monthly, annual or one-time plan, with a 7-day free trial.
 
 ---
 

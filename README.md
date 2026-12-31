@@ -21,8 +21,17 @@ Punto de venta (POS) para kioscos, almacenes y comercios chicos, solo con el cel
 
 ---
 
-## 🔥 NUEVO EN ESTA VERSIÓN (v1.16.0)
+## 🔥 NUEVO EN ESTA VERSIÓN (v1.17.0)
 
+- **Vendé más rápido:** Tus productos en pantalla, los más vendidos primero. Tocalos y la venta se arma sola, con el total siempre a la vista.
+- **Cobrá de un toque:** Justo o con el billete que te dan, y el vuelto en grande. También con tarjeta y con descuento. ¿Te equivocaste? Anulás la venta y todo vuelve a su lugar.
+- **El fiado, al día:** Quién te debe, desde cuándo y cuánto pagó la última vez. Y un mensaje de WhatsApp ya escrito para avisarle.
+- **Cargá tu kiosco en minutos:** Traé la lista de tu proveedor en Excel o PDF: ves qué cambia antes de guardar, y si no era, la deshacés.
+- **Sabés qué reponer:** Elegí cuándo te avisa, cuando queden 5 o los que quieras, y mandale la lista a tu proveedor desde el Resumen.
+- **La compu, completa:** Vender, ventas, productos, precios, clientes, caja y resumen, con la misma cara que en el celu. Mirar es gratis, y vender desde ahí lo probás gratis: 30 ventas o 30 días.
+- **Nuevo con PRO:** Tu copia se guarda sola cada noche en tu Google Drive, imprimís los carteles de precios y le mandás el mes a tu contador en una planilla. Todo eso lo podés probar gratis.
+
+### En la v1.16.0: tus ideas, directo
 - **Mandame tus ideas:** en Más, «Enviar una idea o un problema»: contame qué te falta o qué no anda y me llega directo, sin registrarte.
 
 ### En la v1.15.2: comprar PRO sin trabas
@@ -47,22 +56,22 @@ Punto de venta (POS) para kioscos, almacenes y comercios chicos, solo con el cel
 ## 📸 CAPTURAS
 
 <div align="center">
-  <img src="./assets/ficha/1.png" width="23%" alt="Inicio"/>
-  <img src="./assets/ficha/2.png" width="23%" alt="Escaneá y vendé"/>
-  <img src="./assets/ficha/3.png" width="23%" alt="Pantalla de venta"/>
-  <img src="./assets/ficha/4.png" width="23%" alt="Ajustes"/>
+  <img src="./assets/ficha/es/1.png" width="23%" alt="Vender"/>
+  <img src="./assets/ficha/es/2.png" width="23%" alt="Cobrar"/>
+  <img src="./assets/ficha/es/3.png" width="23%" alt="Clientes"/>
+  <img src="./assets/ficha/es/4.png" width="23%" alt="Leer códigos"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/5.png" width="23%" alt="Resumen"/>
-  <img src="./assets/ficha/6.png" width="23%" alt="Reportes"/>
-  <img src="./assets/ficha/7.png" width="23%" alt="Catálogo de productos"/>
-  <img src="./assets/ficha/8.png" width="23%" alt="Ingreso con PIN"/>
+  <img src="./assets/ficha/es/5.png" width="23%" alt="En la compu"/>
+  <img src="./assets/ficha/es/6.png" width="23%" alt="Resumen"/>
+  <img src="./assets/ficha/es/7.png" width="23%" alt="Subir la lista"/>
+  <img src="./assets/ficha/es/8.png" width="23%" alt="Cerrar la caja"/>
 </div>
 
 <div align="center">
-  <img src="./assets/ficha/compu-1.png" width="48%" alt="En la compu: vender"/>
-  <img src="./assets/ficha/compu-2.png" width="48%" alt="En la compu: reportes"/>
+  <img src="./assets/ficha/es/compu-1.png" width="48%" alt="En la compu: vender"/>
+  <img src="./assets/ficha/es/compu-2.png" width="48%" alt="En la compu: productos"/>
 </div>
 
 ---
@@ -70,57 +79,69 @@ Punto de venta (POS) para kioscos, almacenes y comercios chicos, solo con el cel
 ## 🛠️ FUNCIONES
 
 ### ⚡ Venta rápida
-- Tocás el producto, cobrás y listo. También escaneando el código de barras con la cámara.
-- Favoritos para los productos que más vendés y beep al escanear, como en la caja del súper.
-- Efectivo, transferencia, tarjeta o cuenta corriente, con calculadora de vuelto.
-- Descuentos con motivo y doble confirmación si superan un umbral.
+- Tus productos en pantalla, los más vendidos primero: tocás y cobrás.
+- Escaneá con la cámara del celular, un producto atrás de otro, con beep.
+- 💵 Tocás el billete que te dan y el vuelto sale solo.
+- 💳 Efectivo, transferencia, tarjeta o fiado.
+- 🏷️ Descuentos en % o en plata, con tope para tus empleados.
+- ↩️ ¿Te equivocaste? Anulás la venta y el stock y la caja vuelven a su lugar.
+- 🧾 Mandás el comprobante por WhatsApp.
 
 ### 💻 En la compu
 - Abrí Kioskeo en el navegador de una compu de tu Wi-Fi, sin instalar nada.
 - El celu lee los códigos y cada producto aparece en la compu al instante.
-- Carrito, productos, caja y reportes en pantalla grande.
-- Con PRO, vendé, cobrá y editá desde la compu, también con lector USB.
+- Ventas, productos, clientes, caja y resumen en pantalla grande.
+- Vendé, cobrá y editá desde ahí, también con lector USB: 30 ventas o 30 días gratis.
 
 ### 📦 Productos
-- Arrancás con 716 productos típicos de kiosco, con código de barras y precios de referencia.
-- Cargá a mano, escaneando, desde CSV/Excel o leyendo el PDF de tu proveedor, con vista previa.
-- Fotos, stock mínimo, costo y precio de venta; categorías con color e ícono.
-- Ajustes masivos de precios (% o monto fijo, por categoría o todos).
+- ¿Estás en Argentina? Empezá con 705 productos de kiosco, casi todos con código de barras y con precio de referencia.
+- Cargá a mano, escaneando o con el Excel, CSV o PDF de tu proveedor: ves qué cambia antes de guardar.
+- Fotos, stock mínimo, costo y precio de venta.
+- 🔍 Búsqueda instantánea por nombre o código.
+- 📈 Cambiá muchos precios juntos (% o monto fijo). Si no era, lo deshacés.
+- 🚚 Llegó mercadería: cargás cuántos y te sugiere el precio para ganar lo mismo.
 
 ### 🗃️ Caja
-- Apertura con efectivo inicial y cierre comparando lo esperado con lo contado.
-- Gastos del día e historial con el detalle por medio de pago.
-- Cierres en PDF para compartir.
+- Abrís con lo que hay en el cajón y cerrás contando la plata: te dice si coincide.
+- Cargá los gastos del día (mercadería, servicios, alquiler, sueldos).
+- Todos los cierres guardados, para verlos o mandarlos por WhatsApp.
 
-### 👥 Clientes y cuenta corriente
-- Clientes con saldo, ventas al fiado y cobros parciales o totales.
-- Historial de movimientos por cliente.
+### 👥 Clientes y fiado
+- Quién te debe, cuánto y desde cuándo.
+- Pagos parciales o totales, con los movimientos de cada cliente.
+- 💬 Avisale por WhatsApp con el mensaje ya escrito.
 
-### 📊 Resumen y reportes
-- Facturación, ganancia y productos más vendidos en tiempo real.
-- Reportes por día, semana y mes, con gráficos.
+### 📊 Resumen
+- Lo que vendiste y lo que ganaste: hoy, en la semana, en el mes o en los días que elijas.
+- Lo que falta reponer, en una lista para mandarle a tu proveedor.
+- Lo más vendido y cómo te pagaron.
 
-### 🔒 Seguridad y empleados
-- PIN del dueño y huella; bloqueo automático por inactividad.
-- Empleados con PIN y permisos a medida: cada venta queda firmada.
-- Registro de anulaciones, descuentos y cambios de stock.
+### 🔒 Seguridad
+- PIN del dueño + huella digital.
+- Bloqueo automático, con el tiempo que elijas.
+- Registro de anulaciones, descuentos y cambios de precio y de stock.
+
+### 👔 Empleados
+- Cada uno con su PIN y sus permisos.
+- Cada venta queda firmada: sabés quién hizo qué.
+- Cambio rápido de usuario sin cerrar la app.
 
 ### ☁️ Respaldos
-- Respaldo automático cada 24 horas; se guardan los últimos 10.
-- Exportá por WhatsApp, Drive o Gmail.
+- Se hacen solos y quedan los últimos 10.
+- Mandate una copia por WhatsApp, Drive o Gmail.
 
 ### 🎨 A tu medida
 - Tema claro, oscuro o automático.
 - Español, inglés y portugués.
-- Moneda configurable: ARS, USD, EUR, BRL, MXN, CLP, UYU y más.
+- Más de 150 monedas: ARS, USD, EUR, BRL, MXN, CLP, UYU y más.
 
 ---
 
 ## 💎 GRATIS, Y PRO SIN PUBLICIDAD
 
-Todas las funciones del celular son gratis y sin límites. La versión gratis muestra un anuncio chico, nunca mientras cobrás.
+Todas las funciones del celular son gratis y sin límites. La versión gratis lleva publicidad, nunca mientras cobrás.
 
-Si preferís no ver publicidad, **Kioskeo PRO** la saca de toda la app y suma: vender, cobrar y editar desde la compu; imprimir desde la compu comprobantes, cierres y reportes; el nombre de tu kiosco arriba; y soporte prioritario. Plan mensual, anual o pago único, con 7 días gratis.
+Si preferís no ver publicidad, **Kioskeo PRO** la saca de toda la app y suma: vender y cobrar desde la compu, sin límite; carteles de precios para imprimir; tu copia, sola, cada noche en tu Google Drive; la planilla del mes para tu contador; tu logo y tu nombre en el comprobante; y soporte prioritario. Plan mensual, anual o pago único, con 7 días gratis.
 
 ---
 
