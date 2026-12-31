@@ -4,6 +4,10 @@ Los cambios de cada versión de Kioskeo, tal como aparecen en "Novedades" dentro
 
 ---
 
+## [1.17.1] - 2026-12-31
+
+- **Arreglado:** Con PRO, la pantalla para conectar la compu se ve completa.
+
 ## [1.17.0] - 2026-12-30
 
 - **Vendé más rápido:** Tus productos en pantalla, los más vendidos primero. Tocalos y la venta se arma sola, con el total siempre a la vista.
